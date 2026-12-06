@@ -1,0 +1,3 @@
+# Install NVIDIA's JetPack-compatible PyTorch build first.
+# Do not replace it with a generic PyPI CUDA build.
+-r requirements-common.txt

@@ -1,0 +1,21 @@
+{
+  "seed": 20260920,
+  "trials_per_pair": 5,
+  "candidate_models": "all 27 models",
+  "mandatory_fraction": 0.8,
+  "scenarios": [
+    "10C5: 5 random classes from each of two sibling C10 models",
+    "20C10: 10 random classes from each of two sibling C20 models",
+    "40C20: 20 random classes from each C40 model"
+  ],
+  "hard_constraints": [
+    "select exactly one model",
+    "cover every mandatory class"
+  ],
+  "accuracy_utility": "mean AP50 over requested classes; unsupported optional AP50=0",
+  "criterion_weights": {
+    "accuracy": 0.3333333333333333,
+    "FPS": 0.3333333333333333,
+    "running_power": 0.3333333333333333
+  }
+}

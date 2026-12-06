@@ -1,0 +1,14 @@
+# Experiment files for the Springer ADAS paper
+
+Source manuscript: `manuscript.tex` in `Springer_Resource_Aware_Energy_Efficient_Visual_Perception_for_ADAS_Application_in_Cloud_Connected_Vehicles.zip`. The labels below are the manuscript's table labels. The copies retain their workspace-relative paths. Scripts and their dependency lists are under `codes/`.
+
+| Manuscript result | Data and code |
+| --- | --- |
+| Cloud-side resource measurements (`tab:cloud_family_accuracy_resource`) | Under `organized_tuned_models/comparison/`, `icas_model_database/family_database.csv` supplies the family means. `all_models_reproducible_benchmark/` contains the per-repeat measurements, per-model statistics, architecture metadata, family runtime means and environment record. `all_full_tuned_per_class/` contains detector accuracy, including the paired class comparisons. The main scripts are `benchmark_all_models_reproducible.py`, `validate_all_full_tuned_per_class.py` and `build_icas_model_database.py`. Grouped validation and legacy metadata inputs are included with their generators. |
+| Model recommendation (`tab:icas_hierarchy`) | Under `icas_model_database/`, `hierarchical_mixed_ilp_tests/` supplies seven paired-source rows and `semantic_10c5_ilp_tests/` supplies three semantic rows. Both include trial data, feasible candidates, selection counts, summaries and configuration. Their generators are `test_icas_hierarchical_mixed_ilp.py` and `test_icas_semantic_10c5_ilp.py`. The baseline AP values can be recovered by averaging YOLO11s AP@50 on each trial's requested classes. |
+| Jetson Orin Nano vehicle-side resources (`tab:family_jetson_resource`) | The available Jetson launcher, runtime benchmark, summarizer, device-state capture, manifest and benchmark image are included. The Jetson package and its ZIP contain no recorded runtime results, so the exact run behind the published table could not be verified. |
+| Detection switching latency (`tab:switching`) | The manuscript reports 135 complete switches. The available older switching CSVs measure head activation or report different model-loading statistics. The raw 135-trial log and the script that produced it could not be located. |
+
+The cloud family means and the paired AP@50 findings match the local sources, including 54 of 80 semantic-class wins over YOLO11s. Averaging the stored C10 per-model energy standard deviations gives about 0.034 J/image at three decimals. The manuscript reports 0.035 J/image. The ten recommendation rows match the stored selections, AP utilities and power savings. Each selected model covers all its trial's requested classes, including every optional class.
+
+The copied scripts retain their original path assumptions. To rerun them, use the originals in the workspace, which contains the expected dataset paths and checkpoints. The Jetson launcher also expects the manifest, image and checkpoints in its original package layout. Hardware benchmarks were not rerun.

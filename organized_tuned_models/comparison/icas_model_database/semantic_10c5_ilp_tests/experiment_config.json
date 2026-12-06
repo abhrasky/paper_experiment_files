@@ -1,0 +1,23 @@
+{
+  "seed": 20260920,
+  "trials_per_semantic_model": 5,
+  "source_models": [
+    "Animals",
+    "Food",
+    "Sports"
+  ],
+  "requested_classes": 5,
+  "mandatory_classes": 3,
+  "optional_classes": 2,
+  "candidate_models": "all 27 models",
+  "hard_constraints": [
+    "select exactly one model",
+    "cover all 3 mandatory classes"
+  ],
+  "accuracy_utility": "mean AP50 over 5 requested classes; unsupported optional AP50=0",
+  "criterion_weights": {
+    "accuracy": 0.3333333333333333,
+    "FPS": 0.3333333333333333,
+    "running_power": 0.3333333333333333
+  }
+}

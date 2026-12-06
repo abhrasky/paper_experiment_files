@@ -1,0 +1,6 @@
+ultralytics==8.4.102
+numpy>=1.23.5,<2.0
+opencv-python>=4.8,<4.12
+pandas<2.3
+psutil
+PyYAML

@@ -1,0 +1,2 @@
+family,dataset,checkpoint,checkpoint_sha256,class_id,global_class_id,class_name,precision,recall,ap50,ap50_95,instances,validation_images,imgsz,batch,precision_mode,conf,iou,max_det,accuracy_source
+Class-specific fully tuned,Person,runs/detect/Old/Person_backbone_frozen_v11n/weights/best.pt,8c70441f4d4106118ee4f3c504579f1a2dfea9a6dcd6a7596d4f54b5d6fc7344,0,,person,0.8035791908112649,0.6658650054216245,0.7621497067632028,0.5246165804626448,11004,2693,640,16,FP32,0.001,0.7,300,new matched validation

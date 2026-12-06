@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-09-20T10:11:18.801857+00:00",
+  "hostname": "hevwp4b-CELSIUS-R970",
+  "platform": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+  "python": "3.10.18",
+  "pytorch": "2.13.0+cu130",
+  "pytorch_cuda": "13.0",
+  "ultralytics": "8.4.102",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "driver": "580.178.04",
+  "image_path": "/home/hevwp4b/Desktop/Projects/Vision/YOLOv11/datasets/All/val/images/val/000000000139.jpg",
+  "image_sha256": "ffe0f0cec3b2e27aab1967229cdf0a0d7751dcdd5800322f0b8ac0dffb3b8a8d",
+  "image_shape_hwc": [
+    426,
+    640,
+    3
+  ],
+  "protocol": {
+    "repeats": 5,
+    "warmup": 50,
+    "iterations": 1000,
+    "min_rest": 10.0,
+    "cooldown_tolerance_w": 3.0,
+    "cooldown_consecutive": 10,
+    "cooldown_timeout": 120.0,
+    "fresh": true
+  },
+  "order_policy": "cyclic rotation per repeat",
+  "power_sample_interval_s": 0.02,
+  "unloaded_baseline_power_w": 42.12416,
+  "unloaded_baseline_power_sd_w": 0.14906473224743644,
+  "cooldown_policy": "After model unload/cache clear: minimum rest, then consecutive 0.5 s samples <= unloaded baseline + tolerance; bounded by timeout"
+}
